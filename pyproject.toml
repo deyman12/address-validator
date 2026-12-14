@@ -3,7 +3,7 @@ requires = ["setuptools>=68"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "address-validator"
+name = "coin-address-validator"
 version = "1.0.0"
 description = "Validate and classify cryptocurrency addresses across chains, offline."
 readme = "README.md"
